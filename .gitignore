@@ -1,0 +1,27 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+
+# Local database
+backend/instance/
+*.db
+
+# Dataset (download it from Kaggle yourself; the README will say how)
+ml/dataset/*.csv
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

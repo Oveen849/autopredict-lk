@@ -1,0 +1,95 @@
+{
+  "model_name": "Random Forest",
+  "trained_on": "2026-12-22",
+  "random_state": 42,
+  "currency": "LKR",
+  "target": {
+    "column": "price_lakhs",
+    "unit": "lakhs (1 lakh = Rs. 100,000)",
+    "model_learns_log_of_price": true
+  },
+  "reference_year": 2025,
+  "features": {
+    "categorical": [
+      "brand",
+      "model",
+      "transmission",
+      "fuel_type"
+    ],
+    "numeric": [
+      "age",
+      "engine_cc"
+    ],
+    "all": [
+      "brand",
+      "model",
+      "transmission",
+      "fuel_type",
+      "age",
+      "engine_cc"
+    ]
+  },
+  "training_data": {
+    "source_file": "car_price_dataset.csv",
+    "price_type": "asking prices from online adverts, not confirmed sale prices",
+    "listing_period": "2024-12-03 to 2025-02-05",
+    "rows_used": 6318,
+    "model_families": 49
+  },
+  "cleaning_rules": {
+    "removed_duplicate_adverts": true,
+    "used_cars_without_lease_only": true,
+    "min_year": 1995,
+    "price_range_lakhs": [
+      5,
+      400
+    ],
+    "engine_range_cc": [
+      500,
+      4500
+    ],
+    "min_ads_per_model_family": 30
+  },
+  "validation_rules": {
+    "min_support": 3,
+    "warn_support": 10,
+    "year_tolerance_years": 1,
+    "engine_tolerance": 0.05,
+    "reliable_min_family_ads": 100
+  },
+  "evaluation": {
+    "train_rows": 5054,
+    "test_rows": 1264,
+    "test_split": 0.2,
+    "all_test_cars": {
+      "MAE": 3.0296,
+      "MSE": 32.0473,
+      "RMSE": 5.661,
+      "R2": 0.9672,
+      "Typical % error": 3.4739
+    },
+    "test_cars_without_twin_in_training": {
+      "MAE": 3.6444,
+      "MSE": 43.0525,
+      "RMSE": 6.5614,
+      "R2": 0.9544,
+      "Typical % error": 4.4787
+    },
+    "test_cars_with_twin": 389,
+    "note": "Quote the 'without twin' scores as the cautious accuracy figure."
+  },
+  "limitations": [
+    "Mileage is not used: the dataset's mileage column was found to be calculated from age.",
+    "Vehicle condition, trim level and options are not known to the model.",
+    "Learned from asking prices in adverts from Dec 2024 to Feb 2025; the market has changed since.",
+    "Model variants are grouped into families (for example all Wagon R variants).",
+    "Families with fewer than 100 adverts are marked 'limited' and are less reliable.",
+    "A fuel type, transmission, year or engine size needs at least 3 supporting adverts to be accepted."
+  ],
+  "library_versions": {
+    "python": "3.15.2",
+    "scikit_learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

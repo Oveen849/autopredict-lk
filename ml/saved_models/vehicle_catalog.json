@@ -1,0 +1,2451 @@
+{
+ "CHERY": {
+  "QQ": {
+   "ads": 39,
+   "reliability": "limited",
+   "year_min": 2006,
+   "year_max": 2012,
+   "year_counts": {
+    "2006": 10,
+    "2007": 13,
+    "2008": 2,
+    "2009": 4,
+    "2010": 2,
+    "2011": 5,
+    "2012": 2,
+    "2017": 1
+   },
+   "engine_counts": {
+    "670.0": 1,
+    "798.0": 3,
+    "800.0": 27,
+    "812.0": 6,
+    "833.0": 1,
+    "900.0": 1
+   },
+   "engine_suggestions": [
+    800.0
+   ],
+   "fuel_counts": {
+    "PETROL": 39
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 37,
+    "AUTOMATIC": 2
+   },
+   "transmissions": [
+    "MANUAL"
+   ]
+  }
+ },
+ "DAIHATSU": {
+  "MIRA": {
+   "ads": 37,
+   "reliability": "limited",
+   "year_min": 1996,
+   "year_max": 2019,
+   "year_counts": {
+    "1996": 1,
+    "1997": 2,
+    "2001": 1,
+    "2002": 1,
+    "2003": 1,
+    "2004": 1,
+    "2015": 8,
+    "2016": 12,
+    "2017": 6,
+    "2018": 2,
+    "2019": 1,
+    "2024": 1
+   },
+   "engine_counts": {
+    "650.0": 25,
+    "660.0": 8,
+    "680.0": 1,
+    "847.0": 1,
+    "890.0": 1,
+    "1000.0": 1
+   },
+   "engine_suggestions": [
+    650.0
+   ],
+   "fuel_counts": {
+    "PETROL": 37
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 34,
+    "MANUAL": 3
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "HONDA": {
+  "CIVIC": {
+   "ads": 85,
+   "reliability": "limited",
+   "year_min": 1995,
+   "year_max": 2020,
+   "year_counts": {
+    "1995": 2,
+    "1996": 3,
+    "1997": 3,
+    "1998": 4,
+    "1999": 3,
+    "2000": 3,
+    "2001": 2,
+    "2002": 2,
+    "2003": 2,
+    "2004": 5,
+    "2005": 1,
+    "2006": 4,
+    "2007": 10,
+    "2008": 8,
+    "2012": 2,
+    "2016": 1,
+    "2017": 11,
+    "2018": 14,
+    "2019": 4,
+    "2020": 1
+   },
+   "engine_counts": {
+    "1000.0": 24,
+    "1200.0": 2,
+    "1300.0": 6,
+    "1322.0": 2,
+    "1330.0": 2,
+    "1350.0": 1,
+    "1450.0": 1,
+    "1495.0": 1,
+    "1500.0": 31,
+    "1598.0": 1,
+    "1600.0": 6,
+    "1799.0": 2,
+    "1800.0": 6
+   },
+   "engine_suggestions": [
+    1500.0,
+    1000.0
+   ],
+   "fuel_counts": {
+    "PETROL": 79,
+    "HYBRID": 6
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 69,
+    "MANUAL": 16
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "FIT": {
+   "ads": 275,
+   "reliability": "good",
+   "year_min": 2003,
+   "year_max": 2019,
+   "year_counts": {
+    "2003": 3,
+    "2005": 1,
+    "2007": 5,
+    "2008": 4,
+    "2009": 1,
+    "2010": 9,
+    "2011": 20,
+    "2012": 51,
+    "2013": 63,
+    "2014": 74,
+    "2015": 33,
+    "2016": 4,
+    "2017": 3,
+    "2018": 2,
+    "2020": 1,
+    "2024": 1
+   },
+   "engine_counts": {
+    "1000.0": 2,
+    "1299.0": 1,
+    "1300.0": 58,
+    "1328.0": 4,
+    "1330.0": 37,
+    "1339.0": 1,
+    "1350.0": 1,
+    "1360.0": 2,
+    "1390.0": 4,
+    "1400.0": 2,
+    "1422.0": 1,
+    "1450.0": 1,
+    "1490.0": 25,
+    "1495.0": 5,
+    "1499.0": 2,
+    "1500.0": 127,
+    "1600.0": 1,
+    "1800.0": 1
+   },
+   "engine_suggestions": [
+    1500.0,
+    1300.0,
+    1330.0,
+    1490.0
+   ],
+   "fuel_counts": {
+    "HYBRID": 178,
+    "PETROL": 96,
+    "ELECTRIC": 1
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 275
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "GRACE": {
+   "ads": 76,
+   "reliability": "limited",
+   "year_min": 2014,
+   "year_max": 2018,
+   "year_counts": {
+    "2014": 17,
+    "2015": 25,
+    "2016": 22,
+    "2017": 7,
+    "2018": 5
+   },
+   "engine_counts": {
+    "1450.0": 1,
+    "1490.0": 9,
+    "1493.0": 1,
+    "1496.0": 1,
+    "1500.0": 63,
+    "1893.0": 1
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "HYBRID": 55,
+    "PETROL": 21
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 76
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "INSIGHT": {
+   "ads": 44,
+   "reliability": "limited",
+   "year_min": 2009,
+   "year_max": 2012,
+   "year_counts": {
+    "2009": 15,
+    "2010": 5,
+    "2011": 19,
+    "2012": 5
+   },
+   "engine_counts": {
+    "1300.0": 25,
+    "1330.0": 8,
+    "1333.0": 1,
+    "1339.0": 1,
+    "1350.0": 2,
+    "1500.0": 5,
+    "2003.0": 2
+   },
+   "engine_suggestions": [
+    1300.0
+   ],
+   "fuel_counts": {
+    "HYBRID": 27,
+    "PETROL": 16,
+    "ELECTRIC": 1
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 43,
+    "MANUAL": 1
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  }
+ },
+ "HYUNDAI": {
+  "ACCENT": {
+   "ads": 59,
+   "reliability": "limited",
+   "year_min": 1998,
+   "year_max": 2012,
+   "year_counts": {
+    "1998": 2,
+    "1999": 2,
+    "2000": 13,
+    "2001": 14,
+    "2002": 12,
+    "2003": 4,
+    "2004": 4,
+    "2006": 2,
+    "2007": 2,
+    "2011": 2,
+    "2012": 1,
+    "2015": 1
+   },
+   "engine_counts": {
+    "1300.0": 10,
+    "1341.0": 1,
+    "1395.0": 1,
+    "1400.0": 1,
+    "1490.0": 1,
+    "1495.0": 9,
+    "1499.0": 1,
+    "1500.0": 27,
+    "1562.0": 1,
+    "1600.0": 3,
+    "1714.0": 4
+   },
+   "engine_suggestions": [
+    1500.0,
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 57,
+    "DIESEL": 2
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 37,
+    "AUTOMATIC": 22
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "EON": {
+   "ads": 31,
+   "reliability": "limited",
+   "year_min": 2014,
+   "year_max": 2018,
+   "year_counts": {
+    "2014": 4,
+    "2015": 11,
+    "2016": 10,
+    "2017": 5,
+    "2018": 1
+   },
+   "engine_counts": {
+    "660.0": 1,
+    "800.0": 19,
+    "812.0": 1,
+    "814.0": 6,
+    "815.0": 1,
+    "890.0": 1,
+    "1500.0": 2
+   },
+   "engine_suggestions": [
+    800.0
+   ],
+   "fuel_counts": {
+    "PETROL": 31
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 31
+   },
+   "transmissions": [
+    "MANUAL"
+   ]
+  }
+ },
+ "KIA": {
+  "PICANTO": {
+   "ads": 31,
+   "reliability": "limited",
+   "year_min": 2004,
+   "year_max": 2017,
+   "year_counts": {
+    "2004": 1,
+    "2005": 4,
+    "2006": 1,
+    "2011": 1,
+    "2012": 1,
+    "2016": 19,
+    "2017": 4
+   },
+   "engine_counts": {
+    "946.0": 1,
+    "990.0": 2,
+    "998.0": 4,
+    "1000.0": 22,
+    "1100.0": 1,
+    "1500.0": 1
+   },
+   "engine_suggestions": [
+    1000.0
+   ],
+   "fuel_counts": {
+    "PETROL": 31
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 23,
+    "MANUAL": 8
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "RIO": {
+   "ads": 41,
+   "reliability": "limited",
+   "year_min": 2000,
+   "year_max": 2008,
+   "year_counts": {
+    "2000": 7,
+    "2001": 11,
+    "2002": 3,
+    "2003": 10,
+    "2004": 4,
+    "2007": 2,
+    "2009": 1,
+    "2015": 2,
+    "2021": 1
+   },
+   "engine_counts": {
+    "1300.0": 6,
+    "1320.0": 1,
+    "1341.0": 1,
+    "1343.0": 1,
+    "1350.0": 1,
+    "1400.0": 3,
+    "1490.0": 3,
+    "1493.0": 1,
+    "1500.0": 24
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 41
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 23,
+    "AUTOMATIC": 18
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "MAZDA": {
+  "DEMIO": {
+   "ads": 35,
+   "reliability": "limited",
+   "year_min": 1997,
+   "year_max": 2010,
+   "year_counts": {
+    "1997": 2,
+    "1998": 2,
+    "1999": 2,
+    "2000": 3,
+    "2001": 2,
+    "2002": 1,
+    "2003": 2,
+    "2007": 8,
+    "2008": 4,
+    "2009": 6,
+    "2010": 3
+   },
+   "engine_counts": {
+    "1000.0": 3,
+    "1300.0": 20,
+    "1320.0": 1,
+    "1330.0": 1,
+    "1340.0": 7,
+    "1400.0": 2,
+    "1500.0": 1
+   },
+   "engine_suggestions": [
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 35
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 29,
+    "MANUAL": 6
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "FAMILIA": {
+   "ads": 34,
+   "reliability": "limited",
+   "year_min": 1995,
+   "year_max": 2004,
+   "year_counts": {
+    "1995": 1,
+    "1996": 4,
+    "1997": 3,
+    "1998": 1,
+    "1999": 1,
+    "2000": 6,
+    "2001": 9,
+    "2002": 3,
+    "2003": 5,
+    "2004": 1
+   },
+   "engine_counts": {
+    "1300.0": 4,
+    "1320.0": 3,
+    "1350.0": 1,
+    "1373.0": 1,
+    "1400.0": 2,
+    "1480.0": 2,
+    "1490.0": 7,
+    "1499.0": 1,
+    "1500.0": 12,
+    "1680.0": 1
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 33,
+    "DIESEL": 1
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 27,
+    "MANUAL": 7
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "MICRO": {
+  "PANDA": {
+   "ads": 159,
+   "reliability": "good",
+   "year_min": 2010,
+   "year_max": 2018,
+   "year_counts": {
+    "2000": 1,
+    "2011": 8,
+    "2012": 15,
+    "2013": 23,
+    "2014": 12,
+    "2015": 43,
+    "2016": 26,
+    "2017": 23,
+    "2018": 8
+   },
+   "engine_counts": {
+    "990.0": 1,
+    "997.0": 3,
+    "998.0": 4,
+    "1000.0": 82,
+    "1143.0": 1,
+    "1278.0": 2,
+    "1300.0": 55,
+    "1342.0": 7,
+    "1500.0": 4
+   },
+   "engine_suggestions": [
+    1000.0,
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 159
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 152,
+    "AUTOMATIC": 7
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "MITSUBISHI": {
+  "LANCER": {
+   "ads": 68,
+   "reliability": "limited",
+   "year_min": 1995,
+   "year_max": 2012,
+   "year_counts": {
+    "1995": 2,
+    "1996": 1,
+    "1997": 4,
+    "1998": 4,
+    "1999": 4,
+    "2000": 4,
+    "2001": 9,
+    "2002": 5,
+    "2003": 5,
+    "2004": 4,
+    "2005": 2,
+    "2007": 5,
+    "2008": 13,
+    "2010": 1,
+    "2011": 2,
+    "2012": 1,
+    "2015": 1,
+    "2022": 1
+   },
+   "engine_counts": {
+    "1299.0": 2,
+    "1300.0": 34,
+    "1350.0": 1,
+    "1366.0": 1,
+    "1460.0": 1,
+    "1500.0": 23,
+    "1590.0": 1,
+    "1600.0": 4,
+    "1997.0": 1
+   },
+   "engine_suggestions": [
+    1300.0,
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 68
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 45,
+    "AUTOMATIC": 23
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "NISSAN": {
+  "BLUEBIRD": {
+   "ads": 41,
+   "reliability": "limited",
+   "year_min": 1995,
+   "year_max": 2011,
+   "year_counts": {
+    "1995": 2,
+    "1996": 6,
+    "1997": 1,
+    "1998": 3,
+    "1999": 6,
+    "2000": 5,
+    "2001": 1,
+    "2002": 2,
+    "2004": 4,
+    "2005": 1,
+    "2007": 1,
+    "2008": 1,
+    "2009": 1,
+    "2010": 5,
+    "2011": 2
+   },
+   "engine_counts": {
+    "1500.0": 17,
+    "1700.0": 1,
+    "1760.0": 2,
+    "1790.0": 1,
+    "1800.0": 4,
+    "1843.0": 1,
+    "1950.0": 1,
+    "1970.0": 3,
+    "1973.0": 1,
+    "2000.0": 10
+   },
+   "engine_suggestions": [
+    1500.0,
+    2000.0
+   ],
+   "fuel_counts": {
+    "PETROL": 25,
+    "DIESEL": 16
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 28,
+    "MANUAL": 13
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "FB14": {
+   "ads": 71,
+   "reliability": "limited",
+   "year_min": 1995,
+   "year_max": 2001,
+   "year_counts": {
+    "1995": 6,
+    "1996": 24,
+    "1997": 21,
+    "1998": 10,
+    "1999": 4,
+    "2000": 3,
+    "2001": 1,
+    "2003": 1,
+    "2006": 1
+   },
+   "engine_counts": {
+    "1300.0": 8,
+    "1400.0": 2,
+    "1490.0": 2,
+    "1500.0": 48,
+    "1707.0": 1,
+    "1800.0": 2,
+    "1970.0": 4,
+    "2000.0": 4
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 59,
+    "DIESEL": 12
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 44,
+    "MANUAL": 27
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "FB15": {
+   "ads": 158,
+   "reliability": "good",
+   "year_min": 1998,
+   "year_max": 2006,
+   "year_counts": {
+    "1998": 4,
+    "1999": 28,
+    "2000": 42,
+    "2001": 26,
+    "2002": 22,
+    "2003": 23,
+    "2004": 5,
+    "2005": 5,
+    "2007": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "engine_counts": {
+    "1300.0": 8,
+    "1490.0": 5,
+    "1500.0": 145
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 158
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 147,
+    "MANUAL": 11
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "LEAF": {
+   "ads": 52,
+   "reliability": "limited",
+   "year_min": 2012,
+   "year_max": 2017,
+   "year_counts": {
+    "2012": 8,
+    "2013": 18,
+    "2014": 14,
+    "2015": 9,
+    "2016": 1,
+    "2017": 1,
+    "2018": 1
+   },
+   "engine_counts": {
+    "1170.0": 1,
+    "1500.0": 51
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "ELECTRIC": 51,
+    "HYBRID": 1
+   },
+   "fuel_types": [
+    "ELECTRIC"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 52
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "MARCH": {
+   "ads": 116,
+   "reliability": "good",
+   "year_min": 1995,
+   "year_max": 2010,
+   "year_counts": {
+    "1995": 4,
+    "1996": 3,
+    "1997": 3,
+    "1998": 1,
+    "1999": 3,
+    "2000": 22,
+    "2001": 20,
+    "2002": 23,
+    "2003": 11,
+    "2004": 3,
+    "2005": 4,
+    "2006": 1,
+    "2007": 9,
+    "2008": 3,
+    "2009": 2,
+    "2011": 2,
+    "2020": 1,
+    "2022": 1
+   },
+   "engine_counts": {
+    "990.0": 8,
+    "999.0": 1,
+    "1000.0": 60,
+    "1016.0": 1,
+    "1115.0": 1,
+    "1240.0": 5,
+    "1270.0": 2,
+    "1300.0": 36,
+    "1500.0": 1,
+    "1740.0": 1
+   },
+   "engine_suggestions": [
+    1000.0,
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 116
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 98,
+    "MANUAL": 18
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "N16": {
+   "ads": 63,
+   "reliability": "limited",
+   "year_min": 1999,
+   "year_max": 2007,
+   "year_counts": {
+    "1999": 1,
+    "2000": 19,
+    "2001": 17,
+    "2002": 8,
+    "2003": 8,
+    "2004": 2,
+    "2005": 3,
+    "2006": 1,
+    "2007": 1,
+    "2008": 1,
+    "2011": 1,
+    "2021": 1
+   },
+   "engine_counts": {
+    "1234.0": 1,
+    "1295.0": 1,
+    "1300.0": 10,
+    "1490.0": 3,
+    "1498.0": 1,
+    "1500.0": 29,
+    "1580.0": 1,
+    "1590.0": 5,
+    "1597.0": 2,
+    "1600.0": 5,
+    "1800.0": 5
+   },
+   "engine_suggestions": [
+    1500.0,
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 63
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 47,
+    "MANUAL": 16
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "PULSAR": {
+   "ads": 36,
+   "reliability": "limited",
+   "year_min": 1996,
+   "year_max": 2001,
+   "year_counts": {
+    "1996": 1,
+    "1997": 8,
+    "1998": 12,
+    "1999": 9,
+    "2000": 4,
+    "2001": 2
+   },
+   "engine_counts": {
+    "1400.0": 1,
+    "1470.0": 1,
+    "1490.0": 7,
+    "1500.0": 21,
+    "1527.0": 1,
+    "1970.0": 1,
+    "1997.0": 1,
+    "1998.0": 1,
+    "2000.0": 2
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 28,
+    "DIESEL": 8
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 31,
+    "MANUAL": 5
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "SUNNY": {
+   "ads": 56,
+   "reliability": "limited",
+   "year_min": 1995,
+   "year_max": 2008,
+   "year_counts": {
+    "1995": 3,
+    "1996": 6,
+    "1997": 2,
+    "1998": 5,
+    "1999": 9,
+    "2000": 5,
+    "2001": 4,
+    "2002": 9,
+    "2003": 3,
+    "2004": 3,
+    "2005": 1,
+    "2006": 1,
+    "2007": 1,
+    "2008": 2,
+    "2011": 2
+   },
+   "engine_counts": {
+    "1290.0": 1,
+    "1295.0": 1,
+    "1300.0": 10,
+    "1330.0": 1,
+    "1397.0": 1,
+    "1428.0": 1,
+    "1490.0": 4,
+    "1498.0": 2,
+    "1500.0": 25,
+    "1597.0": 2,
+    "1600.0": 1,
+    "1611.0": 1,
+    "1970.0": 3,
+    "1997.0": 1,
+    "2000.0": 2
+   },
+   "engine_suggestions": [
+    1500.0,
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 49,
+    "DIESEL": 7
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 45,
+    "MANUAL": 11
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "PERODUA": {
+  "VIVA": {
+   "ads": 175,
+   "reliability": "good",
+   "year_min": 2007,
+   "year_max": 2013,
+   "year_counts": {
+    "2007": 1,
+    "2008": 7,
+    "2009": 6,
+    "2010": 26,
+    "2011": 80,
+    "2012": 40,
+    "2013": 15
+   },
+   "engine_counts": {
+    "650.0": 1,
+    "660.0": 2,
+    "850.0": 2,
+    "990.0": 1,
+    "1000.0": 163,
+    "1100.0": 5,
+    "1300.0": 1
+   },
+   "engine_suggestions": [
+    1000.0
+   ],
+   "fuel_counts": {
+    "PETROL": 174,
+    "DIESEL": 1
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 135,
+    "MANUAL": 40
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "RENAULT": {
+  "KWID": {
+   "ads": 47,
+   "reliability": "limited",
+   "year_min": 2016,
+   "year_max": 2019,
+   "year_counts": {
+    "2016": 39,
+    "2017": 5,
+    "2018": 2,
+    "2019": 1
+   },
+   "engine_counts": {
+    "800.0": 42,
+    "1000.0": 1,
+    "1300.0": 2,
+    "1500.0": 1,
+    "2016.0": 1
+   },
+   "engine_suggestions": [
+    800.0
+   ],
+   "fuel_counts": {
+    "PETROL": 47
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 45,
+    "AUTOMATIC": 2
+   },
+   "transmissions": [
+    "MANUAL"
+   ]
+  }
+ },
+ "SUZUKI": {
+  "A-STAR": {
+   "ads": 45,
+   "reliability": "limited",
+   "year_min": 2010,
+   "year_max": 2013,
+   "year_counts": {
+    "2010": 5,
+    "2011": 24,
+    "2012": 13,
+    "2013": 3
+   },
+   "engine_counts": {
+    "998.0": 6,
+    "999.0": 2,
+    "1000.0": 37
+   },
+   "engine_suggestions": [
+    1000.0
+   ],
+   "fuel_counts": {
+    "PETROL": 45
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 26,
+    "AUTOMATIC": 19
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "ALTO": {
+   "ads": 657,
+   "reliability": "good",
+   "year_min": 1999,
+   "year_max": 2019,
+   "year_counts": {
+    "1997": 1,
+    "1998": 1,
+    "2000": 2,
+    "2002": 7,
+    "2003": 26,
+    "2004": 20,
+    "2005": 4,
+    "2006": 25,
+    "2007": 25,
+    "2008": 10,
+    "2009": 4,
+    "2010": 29,
+    "2011": 73,
+    "2012": 30,
+    "2013": 15,
+    "2014": 40,
+    "2015": 234,
+    "2016": 59,
+    "2017": 33,
+    "2018": 17,
+    "2019": 2
+   },
+   "engine_counts": {
+    "600.0": 6,
+    "650.0": 82,
+    "660.0": 40,
+    "669.0": 1,
+    "680.0": 2,
+    "690.0": 1,
+    "698.0": 1,
+    "746.0": 4,
+    "790.0": 1,
+    "796.0": 9,
+    "798.0": 1,
+    "799.0": 7,
+    "800.0": 428,
+    "850.0": 1,
+    "860.0": 1,
+    "880.0": 1,
+    "964.0": 1,
+    "990.0": 2,
+    "998.0": 3,
+    "1000.0": 60,
+    "1060.0": 1,
+    "1100.0": 1,
+    "1111.0": 1,
+    "1197.0": 1,
+    "1500.0": 1
+   },
+   "engine_suggestions": [
+    800.0,
+    650.0,
+    1000.0,
+    660.0
+   ],
+   "fuel_counts": {
+    "PETROL": 645,
+    "HYBRID": 11,
+    "ELECTRIC": 1
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 515,
+    "AUTOMATIC": 142
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "CELERIO": {
+   "ads": 92,
+   "reliability": "limited",
+   "year_min": 2014,
+   "year_max": 2018,
+   "year_counts": {
+    "2014": 16,
+    "2015": 41,
+    "2016": 22,
+    "2017": 11,
+    "2018": 2
+   },
+   "engine_counts": {
+    "990.0": 1,
+    "996.0": 3,
+    "998.0": 1,
+    "1000.0": 81,
+    "1008.0": 3,
+    "1500.0": 3
+   },
+   "engine_suggestions": [
+    1000.0
+   ],
+   "fuel_counts": {
+    "PETROL": 92
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 80,
+    "MANUAL": 12
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "ESTILO": {
+   "ads": 44,
+   "reliability": "limited",
+   "year_min": 2008,
+   "year_max": 2013,
+   "year_counts": {
+    "2008": 3,
+    "2010": 20,
+    "2011": 14,
+    "2012": 6,
+    "2015": 1
+   },
+   "engine_counts": {
+    "650.0": 1,
+    "984.0": 1,
+    "998.0": 4,
+    "999.0": 1,
+    "1000.0": 37
+   },
+   "engine_suggestions": [
+    1000.0
+   ],
+   "fuel_counts": {
+    "PETROL": 43,
+    "DIESEL": 1
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 44
+   },
+   "transmissions": [
+    "MANUAL"
+   ]
+  },
+  "MARUTI": {
+   "ads": 263,
+   "reliability": "good",
+   "year_min": 1995,
+   "year_max": 2014,
+   "year_counts": {
+    "1995": 1,
+    "1996": 3,
+    "1997": 1,
+    "1998": 2,
+    "1999": 4,
+    "2000": 5,
+    "2001": 1,
+    "2002": 1,
+    "2003": 8,
+    "2004": 22,
+    "2005": 25,
+    "2006": 49,
+    "2007": 33,
+    "2008": 13,
+    "2009": 7,
+    "2010": 29,
+    "2011": 37,
+    "2012": 17,
+    "2013": 3,
+    "2014": 1,
+    "2015": 1
+   },
+   "engine_counts": {
+    "600.0": 1,
+    "650.0": 2,
+    "795.0": 8,
+    "796.0": 6,
+    "799.0": 4,
+    "800.0": 234,
+    "1000.0": 7,
+    "1500.0": 1
+   },
+   "engine_suggestions": [
+    800.0
+   ],
+   "fuel_counts": {
+    "PETROL": 262,
+    "DIESEL": 1
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 263
+   },
+   "transmissions": [
+    "MANUAL"
+   ]
+  },
+  "SPACIA": {
+   "ads": 101,
+   "reliability": "good",
+   "year_min": 2015,
+   "year_max": 2018,
+   "year_counts": {
+    "2015": 16,
+    "2016": 24,
+    "2017": 37,
+    "2018": 24
+   },
+   "engine_counts": {
+    "600.0": 1,
+    "630.0": 1,
+    "650.0": 72,
+    "658.0": 1,
+    "660.0": 20,
+    "718.0": 1,
+    "800.0": 2,
+    "909.0": 2,
+    "1500.0": 1
+   },
+   "engine_suggestions": [
+    650.0,
+    660.0
+   ],
+   "fuel_counts": {
+    "PETROL": 54,
+    "HYBRID": 46,
+    "ELECTRIC": 1
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 101
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "SWIFT": {
+   "ads": 232,
+   "reliability": "good",
+   "year_min": 2000,
+   "year_max": 2019,
+   "year_counts": {
+    "1998": 1,
+    "2000": 1,
+    "2001": 2,
+    "2002": 12,
+    "2003": 43,
+    "2004": 50,
+    "2005": 14,
+    "2006": 10,
+    "2007": 12,
+    "2008": 19,
+    "2009": 12,
+    "2010": 14,
+    "2011": 4,
+    "2012": 3,
+    "2015": 1,
+    "2017": 23,
+    "2018": 7,
+    "2019": 4
+   },
+   "engine_counts": {
+    "650.0": 5,
+    "990.0": 1,
+    "998.0": 1,
+    "1000.0": 24,
+    "1197.0": 1,
+    "1200.0": 5,
+    "1240.0": 10,
+    "1242.0": 1,
+    "1250.0": 1,
+    "1300.0": 138,
+    "1319.0": 1,
+    "1320.0": 19,
+    "1330.0": 1,
+    "1350.0": 1,
+    "1360.0": 4,
+    "1400.0": 1,
+    "1490.0": 1,
+    "1500.0": 16,
+    "1650.0": 1
+   },
+   "engine_suggestions": [
+    1300.0,
+    1000.0,
+    1320.0,
+    1500.0,
+    1240.0
+   ],
+   "fuel_counts": {
+    "PETROL": 227,
+    "HYBRID": 4,
+    "DIESEL": 1
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 209,
+    "MANUAL": 23
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "WAGON R": {
+   "ads": 710,
+   "reliability": "good",
+   "year_min": 2002,
+   "year_max": 2021,
+   "year_counts": {
+    "2002": 2,
+    "2003": 2,
+    "2004": 3,
+    "2005": 3,
+    "2006": 6,
+    "2007": 3,
+    "2008": 7,
+    "2010": 2,
+    "2011": 2,
+    "2012": 3,
+    "2013": 1,
+    "2014": 121,
+    "2015": 91,
+    "2016": 54,
+    "2017": 170,
+    "2018": 228,
+    "2019": 8,
+    "2020": 2,
+    "2021": 1,
+    "2024": 1
+   },
+   "engine_counts": {
+    "600.0": 12,
+    "620.0": 1,
+    "630.0": 2,
+    "640.0": 2,
+    "650.0": 337,
+    "651.0": 1,
+    "657.0": 15,
+    "658.0": 9,
+    "659.0": 2,
+    "660.0": 258,
+    "665.0": 1,
+    "680.0": 7,
+    "690.0": 3,
+    "700.0": 2,
+    "750.0": 1,
+    "768.0": 10,
+    "800.0": 7,
+    "850.0": 1,
+    "990.0": 1,
+    "996.0": 1,
+    "998.0": 1,
+    "1000.0": 23,
+    "1005.0": 1,
+    "1061.0": 7,
+    "1063.0": 1,
+    "1300.0": 1,
+    "1500.0": 3
+   },
+   "engine_suggestions": [
+    650.0,
+    660.0,
+    1000.0,
+    657.0,
+    600.0,
+    768.0
+   ],
+   "fuel_counts": {
+    "PETROL": 356,
+    "HYBRID": 352,
+    "ELECTRIC": 1,
+    "DIESEL": 1
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 677,
+    "MANUAL": 33
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "TATA": {
+  "INDICA": {
+   "ads": 32,
+   "reliability": "limited",
+   "year_min": 2003,
+   "year_max": 2015,
+   "year_counts": {
+    "2003": 5,
+    "2005": 3,
+    "2006": 5,
+    "2007": 3,
+    "2009": 1,
+    "2011": 1,
+    "2013": 1,
+    "2014": 6,
+    "2015": 7
+   },
+   "engine_counts": {
+    "650.0": 1,
+    "1180.0": 1,
+    "1193.0": 5,
+    "1200.0": 7,
+    "1300.0": 4,
+    "1396.0": 1,
+    "1398.0": 1,
+    "1400.0": 11,
+    "1405.0": 1
+   },
+   "engine_suggestions": [
+    1400.0
+   ],
+   "fuel_counts": {
+    "PETROL": 32
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 32
+   },
+   "transmissions": [
+    "MANUAL"
+   ]
+  },
+  "NANO": {
+   "ads": 54,
+   "reliability": "limited",
+   "year_min": 2011,
+   "year_max": 2017,
+   "year_counts": {
+    "2011": 13,
+    "2012": 14,
+    "2014": 1,
+    "2015": 7,
+    "2016": 12,
+    "2017": 7
+   },
+   "engine_counts": {
+    "600.0": 6,
+    "610.0": 1,
+    "624.0": 14,
+    "625.0": 2,
+    "626.0": 1,
+    "629.0": 2,
+    "630.0": 1,
+    "634.0": 1,
+    "645.0": 2,
+    "650.0": 14,
+    "659.0": 4,
+    "660.0": 2,
+    "670.0": 1,
+    "750.0": 1,
+    "800.0": 1,
+    "1234.0": 1
+   },
+   "engine_suggestions": [
+    650.0,
+    624.0
+   ],
+   "fuel_counts": {
+    "PETROL": 52,
+    "DIESEL": 2
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "MANUAL": 43,
+    "AUTOMATIC": 11
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  }
+ },
+ "TOYOTA": {
+  "110": {
+   "ads": 39,
+   "reliability": "limited",
+   "year_min": 1996,
+   "year_max": 2001,
+   "year_counts": {
+    "1996": 7,
+    "1997": 18,
+    "1998": 3,
+    "1999": 4,
+    "2000": 4,
+    "2002": 1,
+    "2008": 2
+   },
+   "engine_counts": {
+    "1300.0": 4,
+    "1330.0": 3,
+    "1450.0": 2,
+    "1490.0": 2,
+    "1500.0": 16,
+    "1536.0": 2,
+    "1800.0": 1,
+    "1970.0": 3,
+    "1999.0": 1,
+    "2000.0": 5
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 25,
+    "DIESEL": 14
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 32,
+    "MANUAL": 7
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "ALLION": {
+   "ads": 195,
+   "reliability": "good",
+   "year_min": 2002,
+   "year_max": 2017,
+   "year_counts": {
+    "2002": 13,
+    "2003": 16,
+    "2004": 7,
+    "2005": 6,
+    "2006": 8,
+    "2007": 48,
+    "2008": 25,
+    "2010": 24,
+    "2011": 11,
+    "2012": 3,
+    "2013": 22,
+    "2014": 8,
+    "2016": 2,
+    "2017": 1,
+    "2019": 1
+   },
+   "engine_counts": {
+    "1483.0": 1,
+    "1490.0": 23,
+    "1495.0": 1,
+    "1500.0": 161,
+    "1512.0": 1,
+    "1800.0": 7,
+    "1990.0": 1
+   },
+   "engine_suggestions": [
+    1500.0,
+    1490.0
+   ],
+   "fuel_counts": {
+    "PETROL": 195
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 195
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "AQUA": {
+   "ads": 288,
+   "reliability": "good",
+   "year_min": 2012,
+   "year_max": 2018,
+   "year_counts": {
+    "2012": 78,
+    "2013": 89,
+    "2014": 58,
+    "2015": 52,
+    "2016": 3,
+    "2017": 7,
+    "2018": 1
+   },
+   "engine_counts": {
+    "1000.0": 2,
+    "1300.0": 1,
+    "1400.0": 2,
+    "1450.0": 1,
+    "1460.0": 1,
+    "1490.0": 37,
+    "1495.0": 1,
+    "1496.0": 3,
+    "1498.0": 1,
+    "1499.0": 2,
+    "1500.0": 229,
+    "1660.0": 4,
+    "1842.0": 3,
+    "1890.0": 1
+   },
+   "engine_suggestions": [
+    1500.0,
+    1490.0
+   ],
+   "fuel_counts": {
+    "HYBRID": 206,
+    "PETROL": 81,
+    "ELECTRIC": 1
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 287,
+    "MANUAL": 1
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "AXIO": {
+   "ads": 268,
+   "reliability": "good",
+   "year_min": 2006,
+   "year_max": 2020,
+   "year_counts": {
+    "2001": 1,
+    "2006": 1,
+    "2007": 51,
+    "2008": 38,
+    "2009": 7,
+    "2010": 12,
+    "2011": 7,
+    "2012": 5,
+    "2013": 18,
+    "2014": 20,
+    "2015": 50,
+    "2016": 17,
+    "2017": 27,
+    "2018": 9,
+    "2019": 4,
+    "2020": 1
+   },
+   "engine_counts": {
+    "1000.0": 1,
+    "1300.0": 5,
+    "1330.0": 1,
+    "1450.0": 1,
+    "1460.0": 1,
+    "1490.0": 35,
+    "1496.0": 1,
+    "1498.0": 3,
+    "1499.0": 4,
+    "1500.0": 215,
+    "1550.0": 1
+   },
+   "engine_suggestions": [
+    1500.0,
+    1490.0
+   ],
+   "fuel_counts": {
+    "PETROL": 162,
+    "HYBRID": 105,
+    "DIESEL": 1
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 265,
+    "MANUAL": 3
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "BELTA": {
+   "ads": 56,
+   "reliability": "limited",
+   "year_min": 2006,
+   "year_max": 2012,
+   "year_counts": {
+    "2006": 2,
+    "2007": 21,
+    "2008": 15,
+    "2009": 9,
+    "2010": 4,
+    "2011": 2,
+    "2012": 3
+   },
+   "engine_counts": {
+    "1000.0": 33,
+    "1297.0": 1,
+    "1300.0": 22
+   },
+   "engine_suggestions": [
+    1000.0,
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 56
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 55,
+    "MANUAL": 1
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "CARINA": {
+   "ads": 51,
+   "reliability": "limited",
+   "year_min": 1995,
+   "year_max": 2007,
+   "year_counts": {
+    "1995": 3,
+    "1996": 6,
+    "1997": 15,
+    "1998": 9,
+    "1999": 11,
+    "2000": 3,
+    "2004": 1,
+    "2006": 1,
+    "2007": 1,
+    "2008": 1
+   },
+   "engine_counts": {
+    "1300.0": 1,
+    "1400.0": 1,
+    "1490.0": 2,
+    "1500.0": 23,
+    "1580.0": 2,
+    "1600.0": 2,
+    "1618.0": 1,
+    "1760.0": 1,
+    "1800.0": 3,
+    "1920.0": 1,
+    "1970.0": 3,
+    "1974.0": 1,
+    "1990.0": 1,
+    "2000.0": 9
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 35,
+    "DIESEL": 16
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 41,
+    "MANUAL": 10
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "COROLLA": {
+   "ads": 259,
+   "reliability": "good",
+   "year_min": 1995,
+   "year_max": 2013,
+   "year_counts": {
+    "1995": 13,
+    "1996": 36,
+    "1997": 35,
+    "1998": 12,
+    "1999": 12,
+    "2000": 22,
+    "2001": 16,
+    "2002": 15,
+    "2003": 17,
+    "2004": 10,
+    "2005": 9,
+    "2006": 8,
+    "2007": 10,
+    "2008": 33,
+    "2010": 6,
+    "2011": 2,
+    "2012": 2,
+    "2013": 1
+   },
+   "engine_counts": {
+    "1290.0": 1,
+    "1298.0": 1,
+    "1300.0": 25,
+    "1330.0": 8,
+    "1350.0": 1,
+    "1400.0": 2,
+    "1490.0": 12,
+    "1495.0": 1,
+    "1500.0": 104,
+    "1587.0": 1,
+    "1589.0": 1,
+    "1590.0": 4,
+    "1598.0": 4,
+    "1599.0": 1,
+    "1600.0": 29,
+    "1679.0": 2,
+    "1773.0": 2,
+    "1800.0": 1,
+    "1900.0": 1,
+    "1930.0": 1,
+    "1950.0": 1,
+    "1960.0": 1,
+    "1970.0": 14,
+    "1975.0": 2,
+    "1980.0": 1,
+    "1990.0": 2,
+    "2000.0": 32,
+    "2180.0": 1,
+    "2200.0": 2,
+    "2300.0": 1
+   },
+   "engine_suggestions": [
+    1500.0,
+    2000.0,
+    1600.0,
+    1300.0,
+    1970.0,
+    1490.0
+   ],
+   "fuel_counts": {
+    "PETROL": 195,
+    "DIESEL": 62,
+    "HYBRID": 2
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 201,
+    "MANUAL": 58
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "IST": {
+   "ads": 35,
+   "reliability": "limited",
+   "year_min": 2002,
+   "year_max": 2009,
+   "year_counts": {
+    "2002": 2,
+    "2003": 13,
+    "2004": 6,
+    "2005": 1,
+    "2007": 6,
+    "2008": 4,
+    "2009": 2,
+    "2023": 1
+   },
+   "engine_counts": {
+    "1290.0": 3,
+    "1300.0": 18,
+    "1395.0": 1,
+    "1490.0": 1,
+    "1500.0": 12
+   },
+   "engine_suggestions": [
+    1300.0,
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 35
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 35
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "PASSO": {
+   "ads": 75,
+   "reliability": "limited",
+   "year_min": 2004,
+   "year_max": 2019,
+   "year_counts": {
+    "2004": 5,
+    "2005": 5,
+    "2007": 23,
+    "2008": 10,
+    "2009": 4,
+    "2010": 6,
+    "2011": 2,
+    "2014": 1,
+    "2015": 4,
+    "2016": 5,
+    "2017": 7,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1
+   },
+   "engine_counts": {
+    "980.0": 1,
+    "990.0": 6,
+    "1000.0": 61,
+    "1005.0": 2,
+    "1339.0": 1,
+    "1360.0": 3,
+    "1500.0": 1
+   },
+   "engine_suggestions": [
+    1000.0
+   ],
+   "fuel_counts": {
+    "PETROL": 75
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 75
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "PREMIO": {
+   "ads": 233,
+   "reliability": "good",
+   "year_min": 1997,
+   "year_max": 2020,
+   "year_counts": {
+    "1996": 2,
+    "1998": 1,
+    "1999": 3,
+    "2000": 1,
+    "2002": 5,
+    "2003": 1,
+    "2006": 1,
+    "2007": 18,
+    "2008": 6,
+    "2009": 1,
+    "2010": 17,
+    "2011": 18,
+    "2012": 12,
+    "2013": 37,
+    "2014": 20,
+    "2015": 13,
+    "2016": 15,
+    "2017": 32,
+    "2018": 20,
+    "2019": 7,
+    "2020": 3
+   },
+   "engine_counts": {
+    "1490.0": 22,
+    "1496.0": 1,
+    "1499.0": 2,
+    "1500.0": 184,
+    "1514.0": 5,
+    "1600.0": 2,
+    "1611.0": 2,
+    "1650.0": 1,
+    "1700.0": 1,
+    "1760.0": 1,
+    "1780.0": 2,
+    "1790.0": 2,
+    "1800.0": 4,
+    "1950.0": 1,
+    "1980.0": 1,
+    "2000.0": 2
+   },
+   "engine_suggestions": [
+    1500.0,
+    1490.0
+   ],
+   "fuel_counts": {
+    "PETROL": 228,
+    "DIESEL": 4,
+    "ELECTRIC": 1
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 232,
+    "MANUAL": 1
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "PRIUS": {
+   "ads": 130,
+   "reliability": "good",
+   "year_min": 2007,
+   "year_max": 2016,
+   "year_counts": {
+    "2007": 3,
+    "2008": 17,
+    "2009": 3,
+    "2010": 12,
+    "2011": 23,
+    "2012": 26,
+    "2013": 16,
+    "2014": 15,
+    "2015": 3,
+    "2016": 12
+   },
+   "engine_counts": {
+    "1490.0": 2,
+    "1496.0": 1,
+    "1500.0": 26,
+    "1550.0": 1,
+    "1600.0": 2,
+    "1700.0": 1,
+    "1716.0": 4,
+    "1750.0": 1,
+    "1789.0": 1,
+    "1790.0": 14,
+    "1796.0": 1,
+    "1800.0": 75,
+    "2500.0": 1
+   },
+   "engine_suggestions": [
+    1800.0,
+    1500.0,
+    1790.0
+   ],
+   "fuel_counts": {
+    "HYBRID": 94,
+    "PETROL": 36
+   },
+   "fuel_types": [
+    "HYBRID",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 130
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  },
+  "STARLET": {
+   "ads": 47,
+   "reliability": "limited",
+   "year_min": 1995,
+   "year_max": 2001,
+   "year_counts": {
+    "1995": 7,
+    "1996": 13,
+    "1997": 13,
+    "1998": 7,
+    "1999": 4,
+    "2000": 2,
+    "2002": 1
+   },
+   "engine_counts": {
+    "1000.0": 1,
+    "1283.0": 2,
+    "1300.0": 14,
+    "1330.0": 9,
+    "1333.0": 1,
+    "1350.0": 1,
+    "1450.0": 6,
+    "1500.0": 12,
+    "2000.0": 1
+   },
+   "engine_suggestions": [
+    1300.0,
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 28,
+    "DIESEL": 19
+   },
+   "fuel_types": [
+    "DIESEL",
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 35,
+    "MANUAL": 12
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "VIOS": {
+   "ads": 59,
+   "reliability": "limited",
+   "year_min": 2003,
+   "year_max": 2011,
+   "year_counts": {
+    "2003": 23,
+    "2004": 14,
+    "2005": 4,
+    "2006": 2,
+    "2007": 11,
+    "2008": 2,
+    "2010": 2,
+    "2011": 1
+   },
+   "engine_counts": {
+    "1490.0": 3,
+    "1496.0": 1,
+    "1497.0": 2,
+    "1499.0": 1,
+    "1500.0": 52
+   },
+   "engine_suggestions": [
+    1500.0
+   ],
+   "fuel_counts": {
+    "PETROL": 59
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 56,
+    "MANUAL": 3
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "VITZ": {
+   "ads": 471,
+   "reliability": "good",
+   "year_min": 1999,
+   "year_max": 2019,
+   "year_counts": {
+    "1999": 3,
+    "2000": 3,
+    "2001": 4,
+    "2002": 4,
+    "2003": 3,
+    "2005": 6,
+    "2006": 4,
+    "2007": 89,
+    "2008": 77,
+    "2009": 16,
+    "2010": 21,
+    "2011": 2,
+    "2012": 6,
+    "2013": 2,
+    "2014": 3,
+    "2015": 36,
+    "2016": 66,
+    "2017": 36,
+    "2018": 64,
+    "2019": 26
+   },
+   "engine_counts": {
+    "990.0": 68,
+    "998.0": 1,
+    "999.0": 2,
+    "1000.0": 345,
+    "1015.0": 1,
+    "1077.0": 5,
+    "1200.0": 2,
+    "1300.0": 39,
+    "1490.0": 2,
+    "1500.0": 6
+   },
+   "engine_suggestions": [
+    1000.0,
+    990.0,
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 470,
+    "HYBRID": 1
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 468,
+    "MANUAL": 3
+   },
+   "transmissions": [
+    "AUTOMATIC",
+    "MANUAL"
+   ]
+  },
+  "YARIS": {
+   "ads": 53,
+   "reliability": "limited",
+   "year_min": 2006,
+   "year_max": 2012,
+   "year_counts": {
+    "2006": 7,
+    "2007": 20,
+    "2008": 17,
+    "2009": 1,
+    "2011": 4,
+    "2012": 1,
+    "2014": 1,
+    "2019": 2
+   },
+   "engine_counts": {
+    "1276.0": 2,
+    "1298.0": 1,
+    "1300.0": 47,
+    "1350.0": 1,
+    "1500.0": 2
+   },
+   "engine_suggestions": [
+    1300.0
+   ],
+   "fuel_counts": {
+    "PETROL": 53
+   },
+   "fuel_types": [
+    "PETROL"
+   ],
+   "transmission_counts": {
+    "AUTOMATIC": 51,
+    "MANUAL": 2
+   },
+   "transmissions": [
+    "AUTOMATIC"
+   ]
+  }
+ }
+}
