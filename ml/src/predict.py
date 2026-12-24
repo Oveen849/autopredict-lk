@@ -61,6 +61,22 @@ def _to_number(value):
     return number if math.isfinite(number) else None
 
 
+def _format_years(years):
+    """[2012, 2013, 2014, 2016] -> '2012-2014, 2016'"""
+    if not years:
+        return "none"
+    years = sorted(years)
+    parts, start, previous = [], years[0], years[0]
+    for year in years[1:]:
+        if year == previous + 1:
+            previous = year
+            continue
+        parts.append(str(start) if start == previous else f"{start}-{previous}")
+        start = previous = year
+    parts.append(str(start) if start == previous else f"{start}-{previous}")
+    return ", ".join(parts)
+
+
 def year_support(year_counts, year, tolerance):
     """How many adverts of this vehicle are within +/- tolerance years of 'year'."""
     return sum(n for y, n in year_counts.items() if abs(int(y) - year) <= tolerance)
@@ -90,6 +106,16 @@ class VehiclePredictor:
     # ---- Lists for the website dropdowns ----
     def brands(self):
         return sorted(self.catalog)
+
+    def supported_years(self, family):
+        """Years that pass the year check for this vehicle (family = its catalog entry)."""
+        rules = self.rules
+        return [
+            year
+            for year in range(family["year_min"], family["year_max"] + 1)
+            if year_support(family["year_counts"], year, rules["year_tolerance_years"])
+            >= rules["min_support"]
+        ]
 
     def models_for(self, brand):
         return sorted(self.catalog.get(_clean_text(brand), {}))
@@ -132,7 +158,7 @@ class VehiclePredictor:
             if support < min_support:
                 errors.append(
                     f"Year {year} is not supported for {brand} {model}. "
-                    f"Supported years: {family['year_min']} to {family['year_max']}."
+                    f"Supported years: {_format_years(self.supported_years(family))}."
                 )
             elif support < warn_support:
                 warnings.append(

@@ -54,6 +54,9 @@ export default function Dashboard() {
     body = (
       <div className="mt-12 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">
         <p className="font-medium">{error.message}</p>
+        <button type="button" className="mt-2 underline" onClick={() => window.location.reload()}>
+          Try again
+        </button>
       </div>
     )
   } else if (data.total_predictions === 0) {

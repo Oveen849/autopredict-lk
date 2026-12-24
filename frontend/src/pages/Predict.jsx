@@ -147,7 +147,9 @@ export default function Predict() {
     ? Array.from(
         { length: selectedModel.year_max - selectedModel.year_min + 1 },
         (_, index) => selectedModel.year_max - index,
-      ).map((year) => ({ value: String(year), label: String(year) }))
+      )
+        .filter((year) => !selectedModel.supported_years || selectedModel.supported_years.includes(year))
+        .map((year) => ({ value: String(year), label: String(year) }))
     : []
 
   return (

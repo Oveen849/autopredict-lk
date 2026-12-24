@@ -4,7 +4,7 @@ These are test predictions made by this script, not real users. The vehicles are
 in proportion to how common they are in the training data.
 
 Run (Flask must be running), from the 'backend' folder:
-    python tools\make_test_predictions.py 80
+    python tools/make_test_predictions.py 80
 """
 
 import json
@@ -52,7 +52,7 @@ def main():
         payload = {
             "brand": brand,
             "model": item["name"],
-            "year": random.randint(item["year_min"], item["year_max"]),
+            "year": random.choice(item["supported_years"]),
             "engine_cc": random.choice(item["engine_suggestions"]),
             "transmission": random.choice(item["transmissions"]),
             "fuel_type": random.choice(item["fuel_types"]),

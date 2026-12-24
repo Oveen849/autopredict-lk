@@ -61,6 +61,7 @@ def models():
             "ads": info["ads"],
             "year_min": info["year_min"],
             "year_max": info["year_max"],
+            "supported_years": predictor.supported_years(info),
             "fuel_types": info["fuel_types"],
             "transmissions": info["transmissions"],
             "engine_suggestions": info["engine_suggestions"],
