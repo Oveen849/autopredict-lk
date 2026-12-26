@@ -18,6 +18,9 @@ def _database_url():
     When deployed: set DATABASE_URL to a PostgreSQL address and the same code uses PostgreSQL.
     """
     url = os.environ.get("DATABASE_URL", "").strip()
+    if not url and os.environ.get("VERCEL"):
+        # The only writable place on Vercel. It is temporary: use PostgreSQL for lasting data.
+        return "sqlite:////tmp/autopredict.db"
     if not url:
         return f"sqlite:///{(INSTANCE_DIR / 'autopredict.db').as_posix()}"
     if url.startswith("postgres://"):   # some hosts still use the old spelling

@@ -1,0 +1,11 @@
+frontend
+docs
+deploy
+ml/reports
+ml/notebooks
+ml/dataset
+backend/tests
+backend/tools
+backend/venv
+backend/instance
+.git

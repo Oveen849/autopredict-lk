@@ -26,7 +26,10 @@ def create_app():
     CORS(app, resources={r"/api/*": {"origins": app.config["CORS_ORIGINS"]}})
 
     # Database: create the table the first time the app starts
-    INSTANCE_DIR.mkdir(exist_ok=True)
+    try:
+        INSTANCE_DIR.mkdir(exist_ok=True)
+    except OSError:
+        pass  # read-only file system (for example on Vercel); the database then uses /tmp
     db.init_app(app)
     with app.app_context():
         try:
